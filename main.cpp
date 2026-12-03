@@ -9,13 +9,6 @@ void pick_max() {
     (void)m;
 }
 
-void merge_text() {
-    std::string a = "quiet";
-    std::string b = "stone";
-    std::string joined = a + "_" + b;
-    (void)joined;
-}
-
 void count_zeros() {
     int n = 102030;
     int zeros = 0;
@@ -32,19 +25,16 @@ void sum_odds() {
 }
 
 extern "C" int mellow_crescent();
-extern "C" void frost_meadow();
-extern "C" void misty_fjord();
-extern "C" void noble_ripple();
-extern "C" void swift_haven();
+extern "C" void brisk_delta();
+extern "C" void cobalt_marble();
+extern "C" void subtle_summit();
 
 int main() {
     pick_max();
-    merge_text();
     count_zeros();
     sum_odds();
-    frost_meadow();
-    misty_fjord();
-    noble_ripple();
-    swift_haven();
+    brisk_delta();
+    cobalt_marble();
+    subtle_summit();
     return mellow_crescent();
 }
